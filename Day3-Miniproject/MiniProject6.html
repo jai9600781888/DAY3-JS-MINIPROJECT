@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Project 6</title>
+</head>
+<body>
+    <!-- Mini Project 6: Rock-Paper-Scissors Game -->
+  <h2>Rock-Paper-Scissors Game</h2>
+
+  <script>    
+    let playerChoice = prompt("Choose: rock, paper, or scissors").toLowerCase();
+
+    let choices = ["rock", "paper", "scissors"];
+    let computerChoice = choices[Math.floor(Math.random() * 3)];
+
+    console.log("Player Choice: " + playerChoice);
+    console.log("Computer Choice: " + computerChoice);
+
+    if (playerChoice === computerChoice) {
+      console.log("It's a Tie!");
+    } else if (
+      (playerChoice === "rock" && computerChoice === "scissors") ||
+      (playerChoice === "paper" && computerChoice === "rock") ||
+      (playerChoice === "scissors" && computerChoice === "paper")
+    ) {
+      console.log("You Win! ");
+    } else if (
+      playerChoice === "rock" ||
+      playerChoice === "paper" ||
+      playerChoice === "scissors"
+    ) {
+      console.log("Computer Wins! ");
+    } else {
+      console.log("Invalid choice! Please enter rock, paper, or scissors.");
+    }
+  </script>
+</body>
+</html>

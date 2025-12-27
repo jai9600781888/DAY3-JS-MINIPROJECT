@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Project 5</title>
+</head>
+<body>
+    <!-- Mini Project 5: Grading System with Remarks  -->
+  <h2>Grading System with Remarks</h2>
+
+  <script>
+    // Mini Project 5: Grading System with Remarks 
+  
+    let marks = parseInt(prompt("Enter your marks (0-100):"));
+
+    let grade;
+    let remark;
+
+    if (marks >= 90 && marks <= 100) {
+      grade = "A+";
+      remark = "Excellent";
+    } else if (marks >= 80 && marks <= 89) {
+      grade = "A";
+      remark = "Good";
+    } else if (marks >= 70 && marks <= 79) {
+      grade = "B";
+      remark = "Average";
+    } else if (marks >= 60 && marks <= 69) {
+      grade = "C";
+      remark = "Poor";
+    } else if (marks < 60 && marks >= 0) {
+      grade = "F";
+      remark = "Fail";
+    } else {
+      grade = "Invalid";
+      remark = "Marks should be between 0 and 100";
+    }
+    
+    console.log("Marks: " + marks);
+    console.log("Grade: " + grade);
+    console.log("Remark: " + remark);
+  </script>
+</body>
+</html>
